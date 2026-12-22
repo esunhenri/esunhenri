@@ -26,7 +26,6 @@
     PS C:\> .\__remediation_template(STIG-ID-WN11-CC-000195).ps1 
 #>
 
-
 # Select management type: "GPO" or "Intune"
 $ManagementType = "GPO"
 
