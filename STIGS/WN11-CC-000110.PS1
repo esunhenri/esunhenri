@@ -26,7 +26,6 @@
     PS C:\> .\__remediation_template(STIG-ID-WN11-CC-000110).ps1 
 #>
 
-
 $RegistryPath = "HKLM:\SOFTWARE\Policies\Microsoft\Windows NT\Printers"
 
 # Create the registry key if it does not exist
